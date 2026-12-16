@@ -1,0 +1,16 @@
+TETRIS COLORES - PARA VERCEL
+
+Sube TODOS estos archivos tal cual, con estos mismos nombres y carpetas:
+- index.html (ya activado, con sw.js)
+- manifest.json
+- sw.js
+- privacidad.html
+- icons/icon-192.png
+- icons/icon-512.png
+- icons/icon-192-maskable.png
+- icons/icon-512-maskable.png
+- vercel.json
+- README
+
+En Vercel: New Project > sube la carpeta > Framework: Other / Static, sin build.
+La primera vez necesita internet, después ya abre sin internet.
